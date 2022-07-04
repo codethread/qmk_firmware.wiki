@@ -11,6 +11,12 @@ sleep 5; qmk flash
 - [full list of keycodes](https://docs.qmk.fm/#/keycodes?id=modifiers)
 - [cli commands](https://docs.qmk.fm/#/cli_commands)
 
+setup
+```sh
+qmk config user.keyboard=preonic/rev3_drop
+qmk config user.keymap=codethread
+```
+
 ```sh
 # get C lsp
 qmk generate-compilation-database
